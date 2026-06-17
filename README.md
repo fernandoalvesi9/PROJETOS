@@ -1,0 +1,2 @@
+# primeiro passo
+print("OK! ")
